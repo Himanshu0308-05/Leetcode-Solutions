@@ -42,11 +42,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Newton's Method
 |  |
@@ -260,4 +262,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
