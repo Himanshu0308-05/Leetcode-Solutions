@@ -1,34 +1,33 @@
+
 class Solution {
 public:
-    long long gcdll(long long x, long long y) {
-        while (y != 0) {
-            long long t = x % y;
-            x = y;
-            y = t;
-        }
-        return x;
-    }
-
-    long long lcmll(long long x, long long y) {
-        return x / gcdll(x, y) * y;
-    }
-
     int nthUglyNumber(int n, int a, int b, int c) {
-        long long A = a, B = b, C = c;
-        long long ab = lcmll(A, B), bc = lcmll(B, C), ac = lcmll(A, C);
-        long long abc = lcmll(ab, C);
 
-        long long lo = 1;
-        long long hi = min(2000000000LL, (long long)n * min(a, min(b, c)));
+        long long low = 1;
+        long long high = 2e9;
 
-        while (lo < hi) {
-            long long mid = lo + (hi - lo) / 2;
-            long long cnt = mid / A + mid / B + mid / C
-                          - mid / ab - mid / bc - mid / ac
-                          + mid / abc;
-            if (cnt >= n) hi = mid;
-            else lo = mid + 1;
+        long long ab = lcm(1LL * a, 1LL * b);
+        long long bc = lcm(1LL * b, 1LL * c);
+        long long ac = lcm(1LL * a, 1LL * c);
+
+        long long abc = lcm(ab, 1LL * c);
+
+        while (low < high) {
+
+            long long mid = low + (high - low) / 2;
+
+            long long count = mid/a + mid/b + mid/c
+                            - mid/ab - mid/bc - mid/ac
+                            + mid/abc;
+
+            if (count >= n) {
+                high = mid;
+            }
+            else {
+                low = mid + 1;
+            }
         }
-        return (int)lo;
+
+        return (int)low;
     }
 };
