@@ -1,25 +1,30 @@
 class Solution {
 public:
-    void solve(string &digits , vector<string> &ans, const string keypads[10], string &output, int idx){
-        if(idx == digits.length()){
-            ans.push_back(output);
-            return;
-        }
-        int val = digits[idx] - '0';
-        string s = keypads[val];
-        for(int i=0; i<(int)s.length(); i++){
-            output.push_back(s[i]);
-            solve(digits,ans,keypads,output,idx+1);
-            output.pop_back();
-        }
-    }
     vector<string> letterCombinations(string digits) {
-        string keypads[10] = {"", "", "abc", "def", "ghi" , "jkl", "mno", "pqrs", "tuv", "wxyz"}; 
-        string output;
+
+        string keypad[10] = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+
         vector<string> ans;
-        solve(digits,ans,keypads,output,0);
+        string temp;
+        solve(0,digits,ans,temp,keypad);
 
         return ans;
+
         
+    }
+private:
+    void solve(int idx , string &digits, vector<string> &ans, string &temp, const string keypad[10]){
+        if(idx == digits.length()){
+            ans.push_back(temp);
+            return;
+        }
+        int digit = digits[idx]-'0';
+        string s = keypad[digit];
+
+        for(int i=0; i<s.length(); i++){
+            temp.push_back(s[i]);
+            solve(idx+1,digits,ans,temp,keypad);
+            temp.pop_back();
+        }
     }
 };
