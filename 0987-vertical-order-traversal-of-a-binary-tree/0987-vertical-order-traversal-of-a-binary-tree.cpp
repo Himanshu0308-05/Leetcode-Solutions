@@ -37,9 +37,7 @@ public:
         for(auto &v : mp){
             vector<int> col;
             for(auto &l : v.second){
-                for(auto &q : l.second){
-                    col.push_back(q);
-                }
+            col.insert(col.end(),l.second.begin(),l.second.end());
             }
             ans.push_back(col);
         }
