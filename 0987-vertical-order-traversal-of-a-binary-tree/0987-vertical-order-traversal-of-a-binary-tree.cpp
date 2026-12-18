@@ -11,29 +11,17 @@
  */
 class Solution {
 public:
+    void inorder(TreeNode* root,int v, int l,  map<int,map<int,multiset<int>>> &mp){
+        if(root == nullptr) return;
+            inorder(root->left,v-1,l+1,mp);
+            mp[v][l].insert(root->val);
+            inorder(root->right,v+1,l+1,mp);
+    }
     vector<vector<int>> verticalTraversal(TreeNode* root) {
 
         vector<vector<int>> ans;
-        queue<pair<TreeNode*,pair<int , int>>> q;
         map<int,map<int,multiset<int>>> mp;
-
-        q.push({root,{0,0}});
-
-        while(!q.empty()){
-            auto p = q.front();
-            q.pop();
-            int x = p.second.first; int y = p.second.second;
-            TreeNode* node = p.first;
-            mp[x][y].insert(node->val);
-            if(node->left){
-                q.push({node->left, {x-1, y+1}});
-            }
-             if(node->right){
-                q.push({node->right, {x+1, y+1}});
-            }
-
-        }
-
+        inorder(root,0,0,mp);
         for(auto &v : mp){
             vector<int> col;
             for(auto &l : v.second){
