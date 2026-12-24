@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
