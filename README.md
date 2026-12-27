@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0263-ugly-number) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Breadth-First Search
 |  |
@@ -420,4 +422,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Himanshu0308-05/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
