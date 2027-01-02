@@ -1,13 +1,19 @@
 class Solution {
 public:
     int secondHighest(string s) {
-       set<int> ans;
-        for(const char ch : s){
-            if('0' <= ch && ch <= '9'){
-               ans.insert(ch-'0');
+        int first = -1 , second = -1;
+        for(char ch : s){
+            if(isdigit(ch)){
+                int num = ch - '0';
+                if(first < num){
+                    second = first;
+                    first = num;
+                }
+                else if(num < first && second < num){
+                    second = num;
+                }
             }
         }
-        cout<<ans.size();
-       return ans.size() >= 2 ? *prev(ans.end(), 2) : -1;
+        return second;
     }
 };
